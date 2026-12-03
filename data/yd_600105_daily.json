@@ -3,23 +3,10 @@
   "name": "永鼎股份",
   "market": "SH",
   "source": "Tencent qfqday",
-  "updatedAt": "2026-12-02T10:44:51+00:00",
+  "updatedAt": "2026-12-03T10:18:21+00:00",
   "count": 421,
-  "latest": "2026-12-02",
+  "latest": "2026-12-03",
   "daily": [
-    {
-      "date": "2025-03-12",
-      "open": 5.815,
-      "close": 5.955,
-      "high": 6.085,
-      "low": 5.795,
-      "volume": 1330980.0,
-      "amount": 792598590.0,
-      "amplitude": 4.9871,
-      "changePct": 2.4076,
-      "change": 0.14,
-      "turnover": null
-    },
     {
       "date": "2025-03-13",
       "open": 6.015,
@@ -28,9 +15,9 @@
       "low": 5.745,
       "volume": 1088720.0,
       "amount": 634179400.0,
-      "amplitude": 5.8774,
-      "changePct": -2.183,
-      "change": -0.13,
+      "amplitude": 5.8188,
+      "changePct": -3.1588,
+      "change": -0.19,
       "turnover": null
     },
     {
@@ -5478,6 +5465,19 @@
       "amplitude": 5.4101,
       "changePct": 4.7557,
       "change": 1.09,
+      "turnover": null
+    },
+    {
+      "date": "2026-12-03",
+      "open": 23.94,
+      "close": 24.23,
+      "high": 24.86,
+      "low": 23.77,
+      "volume": 1059029.0,
+      "amount": 2566027267.0,
+      "amplitude": 4.5398,
+      "changePct": 0.9163,
+      "change": 0.22,
       "turnover": null
     }
   ]
